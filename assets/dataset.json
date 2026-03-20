@@ -1,0 +1,162 @@
+[
+  {
+    "manufacturer": "Nintendo",
+    "console": "NES",
+    "full_name": "Nintendo Entertainment System",
+    "generation": 3,
+    "release_year": 1983,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Nintendo",
+    "console": "SNES",
+    "full_name": "Super Nintendo Entertainment System",
+    "generation": 4,
+    "release_year": 1990,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Nintendo",
+    "console": "Nintendo 64",
+    "full_name": "Nintendo 64",
+    "generation": 5,
+    "release_year": 1996,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Nintendo",
+    "console": "Wii",
+    "full_name": "Nintendo Wii",
+    "generation": 7,
+    "release_year": 2006,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Nintendo",
+    "console": "Switch",
+    "full_name": "Nintendo Switch",
+    "generation": 8,
+    "release_year": 2017,
+    "type": "hybrid"
+  },
+  {
+    "manufacturer": "Sony",
+    "console": "PS1",
+    "full_name": "PlayStation",
+    "generation": 5,
+    "release_year": 1994,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Sony",
+    "console": "PS2",
+    "full_name": "PlayStation 2",
+    "generation": 6,
+    "release_year": 2000,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Sony",
+    "console": "PS3",
+    "full_name": "PlayStation 3",
+    "generation": 7,
+    "release_year": 2006,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Sony",
+    "console": "PS4",
+    "full_name": "PlayStation 4",
+    "generation": 8,
+    "release_year": 2013,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Sony",
+    "console": "PS5",
+    "full_name": "PlayStation 5",
+    "generation": 9,
+    "release_year": 2020,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Microsoft",
+    "console": "Xbox",
+    "full_name": "Xbox",
+    "generation": 6,
+    "release_year": 2001,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Microsoft",
+    "console": "Xbox 360",
+    "full_name": "Xbox 360",
+    "generation": 7,
+    "release_year": 2005,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Microsoft",
+    "console": "Xbox One",
+    "full_name": "Xbox One",
+    "generation": 8,
+    "release_year": 2013,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Microsoft",
+    "console": "Xbox Series X",
+    "full_name": "Xbox Series X",
+    "generation": 9,
+    "release_year": 2020,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Microsoft",
+    "console": "Xbox Series S",
+    "full_name": "Xbox Series S",
+    "generation": 9,
+    "release_year": 2020,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Sega",
+    "console": "SG-1000",
+    "full_name": "Sega SG-1000",
+    "generation": 3,
+    "release_year": 1983,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Sega",
+    "console": "Master System",
+    "full_name": "Sega Master System",
+    "generation": 3,
+    "release_year": 1985,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Sega",
+    "console": "Genesis",
+    "full_name": "Sega Genesis / Mega Drive",
+    "generation": 4,
+    "release_year": 1988,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Sega",
+    "console": "Saturn",
+    "full_name": "Sega Saturn",
+    "generation": 5,
+    "release_year": 1994,
+    "type": "home"
+  },
+  {
+    "manufacturer": "Sega",
+    "console": "Dreamcast",
+    "full_name": "Sega Dreamcast",
+    "generation": 6,
+    "release_year": 1998,
+    "type": "home"
+  }
+]
